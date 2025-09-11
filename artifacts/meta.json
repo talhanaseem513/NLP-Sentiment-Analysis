@@ -1,0 +1,22 @@
+{
+  "vectorizer": {
+    "max_features": 20000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2
+  },
+  "model": "LogisticRegression(class_weight='balanced', max_iter=2000)",
+  "negation": {
+    "enabled": true,
+    "negators": [
+      "n't",
+      "never",
+      "no",
+      "not"
+    ],
+    "max_scope": 6
+  },
+  "macro_f1": 0.7268
+}
